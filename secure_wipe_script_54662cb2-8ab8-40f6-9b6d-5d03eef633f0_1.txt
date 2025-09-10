@@ -1,0 +1,10 @@
+list disk
+select disk 1
+detail disk
+attributes disk clear readonly noerr
+online disk noerr
+clean
+convert mbr
+create partition primary
+format fs=ntfs quick label=SECUREWIPED
+assign letter=Z
